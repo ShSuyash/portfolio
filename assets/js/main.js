@@ -520,14 +520,46 @@ function initContactForm() {
       return;
     }
 
-    // Submit Animation Feedback
-    showStatus('Processing your message...', '');
-    
-    // Simulate API Response delay
-    setTimeout(() => {
-      showStatus('Thank you! Your message was sent successfully. Shreyansh will get back to you shortly.', 'success');
+    // Submit via FormSubmit AJAX API
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const originalBtnText = submitBtn.innerHTML;
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending...';
+
+    showStatus('Sending your message...', '');
+
+    fetch('https://formsubmit.co/ajax/suyash.sh19@gmail.com', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept': 'application/json'
+      },
+      body: JSON.stringify({
+        name: name,
+        email: email,
+        subject: subject,
+        message: message
+      })
+    })
+    .then(response => {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalBtnText;
+      if (response.ok) {
+        return response.json();
+      } else {
+        throw new Error('FormSubmit returned a non-ok status.');
+      }
+    })
+    .then(data => {
+      showStatus('Thank you! Your message was sent successfully. (Note: If this is the first submit, check your email to activate FormSubmit).', 'success');
       form.reset();
-    }, 1500);
+    })
+    .catch(error => {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalBtnText;
+      console.error('Form submission error:', error);
+      showStatus('Oops! Something went wrong. Please try again or email directly.', 'error');
+    });
   });
 
   function validateEmail(email) {
