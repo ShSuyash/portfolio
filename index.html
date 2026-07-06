@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfolio of Shreyansh Suyash - Computational Biologist & AI Researcher. Bridging deep structural biology with advanced Deep Learning for drug discovery and precision oncology.">
+  <meta name="keywords"
+    content="Computational Biology, AI in Drug Discovery, Bioinformatics, Deep Learning, Molecular Dynamics, Protein Language Models, Machine Learning, Shreyansh Suyash">
+  <meta name="author" content="Shreyansh Suyash">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://suyashsh19.wixsite.com/shreyanshsuyash">
+  <meta property="og:title" content="Shreyansh Suyash | Computational Biologist & AI Researcher">
+  <meta property="og:description"
+    content="Bridging deep structural biology with advanced Deep Learning for drug discovery and precision oncology.">
+  <meta property="og:image" content="assets/images/profile-placeholder.svg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Shreyansh Suyash | Computational Biologist & AI Researcher">
+  <meta property="twitter:description"
+    content="Bridging deep structural biology with advanced Deep Learning for drug discovery and precision oncology.">
+  <meta property="twitter:image" content="assets/images/profile-placeholder.svg">
+
+  <title>Shreyansh Suyash | Computational Biologist & AI Researcher</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/profile-placeholder.svg">
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+  <!-- Loading Splash Screen -->
+  <div class="loader-overlay" id="loader">
+    <div class="loader-spinner"></div>
+    <div class="loader-text">SHREYANSH SUYASH</div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-bar" id="scroll-progress"></div>
+
+  <!-- Subtle Custom Cursor follow element -->
+  <div id="custom-cursor"></div>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="navbar">
+      <a href="#hero" class="logo" aria-label="Shreyansh Suyash Home">
+        <i data-lucide="dna"></i>
+        <span>S</span>suyash
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu" aria-controls="nav-links"
+        aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education-achievements">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Dark/Light Theme">
+          <i data-lucide="sun" class="sun-icon"></i>
+          <i data-lucide="moon" class="moon-icon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-wrapper">
+    <canvas id="hero-canvas"></canvas>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="hero-tag reveal">Fusing Code & Biology</span>
+        <h1 class="hero-title reveal">Shreyansh Suyash</h1>
+        <div class="hero-subtitle reveal">
+          I'm a <span id="typing-text"></span><span class="typing-cursor">|</span>
+        </div>
+        <p class="hero-description reveal">
+          Computational Biologist & Data Scientist bridging deep structural biology with advanced Deep Learning.
+          Specializing in AI-driven models for drug discovery and precision oncology.
+        </p>
+
+        <div class="hero-buttons reveal">
+          <a href="resume/Shreyansh_Suyash_Resume.pdf" class="btn btn-primary" download="Shreyansh_Suyash_Resume.pdf"
+            aria-label="Download Resume PDF">
+            <i data-lucide="download"></i> Download Resume
+          </a>
+          <a href="#contact" class="btn btn-secondary" aria-label="Scroll to Contact section">
+            <i data-lucide="mail"></i> Let's Connect
+          </a>
+        </div>
+
+        <div class="social-links reveal">
+          <a href="https://www.linkedin.com/in/sh-suyash/" target="_blank" rel="noopener noreferrer" class="social-icon"
+            aria-label="LinkedIn Profile">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-linkedin">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+              <rect width="4" height="12" x="2" y="9" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+          <a href="https://github.com/ShSuyash" target="_blank" rel="noopener noreferrer" class="social-icon"
+            aria-label="GitHub Profile">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-github">
+              <path
+                d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+              <path d="M9 18c-4.51 2-5-2-7-2" />
+            </svg>
+          </a>
+          <a href="https://orcid.org/0000-0003-2465-0908" target="_blank" rel="noopener noreferrer" class="social-icon"
+            aria-label="ORCID Profile">
+            <i data-lucide="database"></i>
+          </a>
+          <a href="https://scholar.google.com/scholar?q=Shreyansh+Suyash" target="_blank" rel="noopener noreferrer"
+            class="social-icon" aria-label="Google Scholar Search">
+            <i data-lucide="graduation-cap"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper reveal">
+        <div class="profile-frame">
+          <div class="glow-ring"></div>
+          <img src="assets/images/profile-placeholder.svg" alt="Shreyansh Suyash Portrait" class="profile-image"
+            width="280" height="280">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-subtitle">Introduction</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I am a Computational Biologist and Data Scientist with over 3 years of experience bridging structural
+            biology with advanced Deep Learning. I specialize in building ML-based models for drug response prediction
+            and automated drug discovery workflows.
+          </p>
+          <p>
+            My research has been published in peer-reviewed scientific journals, documenting my contributions to
+            protein-ligand complexes rescoring, vaccine construct design, and machine learning models for assessing
+            protein stability.
+          </p>
+          <p>
+            Currently, I focus on integrating molecular representations (such as SMILES and protein sequences) with
+            structural topologies (using Graph Convolutional Networks and Variational Autoencoders) to enhance precision
+            oncology outcomes.
+          </p>
+          <a href="#experience" class="btn btn-outline" style="margin-top: 10px;">
+            View Experience Timeline <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="about-highlights reveal">
+          <div class="highlight-box">
+            <i data-lucide="briefcase" class="highlight-icon"></i>
+            <span class="highlight-title">3+ Years</span>
+            <span class="highlight-desc">Professional Experience in Biotech & Research</span>
+          </div>
+          <div class="highlight-box">
+            <i data-lucide="book-open" class="highlight-icon"></i>
+            <span class="highlight-title">5 Publications</span>
+            <span class="highlight-desc">Indexed peer-reviewed articles & DOIs</span>
+          </div>
+          <div class="highlight-box">
+            <i data-lucide="award" class="highlight-icon"></i>
+            <span class="highlight-title">AIR 396</span>
+            <span class="highlight-desc">GATE Biotechnology Qualifier</span>
+          </div>
+          <div class="highlight-box">
+            <i data-lucide="cpu" class="highlight-icon"></i>
+            <span class="highlight-title">Bio & AI</span>
+            <span class="highlight-desc">Advanced ML frameworks & Biophysics Simulations</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-subtitle">Career Path</span>
+        <h2 class="section-title">Work Experience</h2>
+      </div>
+
+      <div class="timeline">
+        <!-- Katamaran Industries -->
+        <div class="timeline-item reveal reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-panel">
+            <span class="timeline-date">Apr 2025 – Present</span>
+            <h3 class="timeline-title">Computational Biologist</h3>
+            <h4 class="timeline-subtitle">Katamaran Industries, Bengaluru</h4>
+            <div class="timeline-content">
+              <ul>
+                <li>Engineered a multi-modal Deep Learning framework for drug response prediction, integrating VAE for
+                  molecular representation and GCN for structural topology to enhance precision oncology outcomes.</li>
+                <li>Developed and deployed an automated, in-house drug discovery pipeline, reducing the cycle time from
+                  hit-identification to lead-optimization by 30%.</li>
+                <li>Optimized neural network training using high-performance GPU acceleration, handling large-scale
+                  biological datasets with millions of parameters.</li>
+              </ul>
+              <div class="tech-chips">
+                <span class="tech-chip">PyTorch</span>
+                <span class="tech-chip">GCN</span>
+                <span class="tech-chip">VAE</span>
+                <span class="tech-chip">GPU Optimization</span>
+                <span class="tech-chip">Drug Discovery</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Growdea Technologies -->
+        <div class="timeline-item reveal reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-panel">
+            <span class="timeline-date">Jun 2023 – Apr 2025</span>
+            <h3 class="timeline-title">Computational Biologist</h3>
+            <h4 class="timeline-subtitle">Growdea Technologies, Gurugram</h4>
+            <div class="timeline-content">
+              <ul>
+                <li>Built end-to-end data pipelines for protein sequences and molecular SMILES, implementing rigorous
+                  feature engineering to improve model generalizability.</li>
+                <li>Spearheaded virtual screening projects for international clients, utilizing rescoring algorithms
+                  that increased binder identification accuracy by 25%.</li>
+                <li>Conducted extensive statistical analysis and biophysics-based MD simulations to validate the
+                  thermodynamic stability of therapeutic peptides and small molecules.</li>
+              </ul>
+              <div class="tech-chips">
+                <span class="tech-chip">RDKit</span>
+                <span class="tech-chip">MDAnalysis</span>
+                <span class="tech-chip">GROMACS</span>
+                <span class="tech-chip">MD Simulations</span>
+                <span class="tech-chip">Python</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Growdea Technologies Intern -->
+        <div class="timeline-item reveal reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-panel">
+            <span class="timeline-date">May 2023 – Jun 2023</span>
+            <h3 class="timeline-title">Research Intern</h3>
+            <h4 class="timeline-subtitle">Growdea Technologies, Gurugram</h4>
+            <div class="timeline-content">
+              <ul>
+                <li>Implemented AI/ML workflows for therapeutic peptide discovery and performed molecular dynamics (MD)
+                  simulations to assess peptide-protein interactions.</li>
+              </ul>
+              <div class="tech-chips">
+                <span class="tech-chip">AI/ML Workflows</span>
+                <span class="tech-chip">MD Simulations</span>
+                <span class="tech-chip">Peptide Engineering</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research Interests Section -->
+  <section id="research" class="section">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-subtitle">Focus Areas</span>
+        <h2 class="section-title">Research Interests</h2>
+      </div>
+
+      <div class="interests-grid">
+        <!-- Card 1 -->
+        <div class="interest-card reveal">
+          <div class="interest-icon-box"><i data-lucide="shield-alert"></i></div>
+          <h3 class="interest-title">AI in Drug Discovery</h3>
+          <p class="interest-desc">Designing custom Graph Neural Networks and generative representation models (VAEs) to
+            automate hit identification and optimize chemical leads.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="interest-card reveal">
+          <div class="interest-icon-box"><i data-lucide="git-branch"></i></div>
+          <h3 class="interest-title">Protein Language Models</h3>
+          <p class="interest-desc">Utilizing sequence-based foundation models to forecast protein stability variations,
+            mutations, and structural interactions in-silico.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="interest-card reveal">
+          <div class="interest-icon-box"><i data-lucide="activity"></i></div>
+          <h3 class="interest-title">Molecular Dynamics</h3>
+          <p class="interest-desc">Running GROMACS-based all-atom simulations and QM/MM calculations to study protein
+            stability in heavy water and calculate peptide binding free energies.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="interest-card reveal">
+          <div class="interest-icon-box"><i data-lucide="target"></i></div>
+          <h3 class="interest-title">Precision Oncology</h3>
+          <p class="interest-desc">Developing predictive deep learning frameworks integrating multi-omics profiles and
+            tumor-cell graphs to predict patient drug response rates.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-subtitle">Technical Projects</span>
+        <h2 class="section-title">Key Projects</h2>
+      </div>
+
+      <div class="grid grid-3">
+        <!-- KAPA Project -->
+        <div class="project-card glass-panel reveal">
+          <div class="project-card-header">
+            <div class="project-icon-row">
+              <i data-lucide="microscope" style="width: 32px; height: 32px;"></i>
+              <a href="https://github.com/ShSuyash" target="_blank" rel="noopener noreferrer"
+                aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" class="lucide lucide-github">
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                  <path d="M9 18c-4.51 2-5-2-7-2" />
+                </svg></a>
+            </div>
+            <h3 class="project-title">KAPA: Drug Response Prediction</h3>
+          </div>
+          <p class="project-desc">
+            Developing KAPA, a multi-modal Deep Learning framework for drug response prediction at Katamaran Industries.
+            Integrates Variational Autoencoders (VAEs) for latent molecular representations and Graph Convolutional
+            Networks (GCNs) for structural topology.
+          </p>
+          <div class="project-outcome">
+            <strong>Outcome:</strong> Developed response prediction platform, helping de-risk clinical studies.
+          </div>
+          <div class="project-footer">
+            <div class="tech-chips">
+              <span class="tech-chip">PyTorch</span>
+              <span class="tech-chip">VAE</span>
+              <span class="tech-chip">GCN</span>
+              <span class="tech-chip">GPU Optimization</span>
+              <span class="tech-chip">Precision Oncology</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- RNA-Editing Correlation -->
+        <div class="project-card glass-panel reveal">
+          <div class="project-card-header">
+            <div class="project-icon-row">
+              <i data-lucide="dna" style="width: 32px; height: 32px;"></i>
+              <a href="https://github.com/ShSuyash" target="_blank" rel="noopener noreferrer"
+                aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" class="lucide lucide-github">
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                  <path d="M9 18c-4.51 2-5-2-7-2" />
+                </svg></a>
+            </div>
+            <h3 class="project-title">RNA-Editing Correlation</h3>
+          </div>
+          <p class="project-desc">
+            Building a deep learning model to correlate 3D RNA structural topologies with cell-specific editing events
+            using PyTorch and network analysis.
+          </p>
+          <div class="project-outcome">
+            <strong>Outcome:</strong> Identifies structural pockets susceptible to tissue-specific RNA editing
+            processes.
+          </div>
+          <div class="project-footer">
+            <div class="tech-chips">
+              <span class="tech-chip">PyTorch</span>
+              <span class="tech-chip">3D RNA Topology</span>
+              <span class="tech-chip">Deep Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Protein in D2O -->
+        <div class="project-card glass-panel reveal">
+          <div class="project-card-header">
+            <div class="project-icon-row">
+              <i data-lucide="droplet" style="width: 32px; height: 32px;"></i>
+              <a href="https://github.com/ShSuyash" target="_blank" rel="noopener noreferrer"
+                aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" class="lucide lucide-github">
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                  <path d="M9 18c-4.51 2-5-2-7-2" />
+                </svg></a>
+            </div>
+            <h3 class="project-title">Protein Behavior in D₂O</h3>
+          </div>
+          <p class="project-desc">
+            Investigated changes in structural dynamics and solvent interactions of target proteins when placed in heavy
+            water (deuterium oxide).
+          </p>
+          <div class="project-outcome">
+            <strong>Outcome:</strong> Provided physical model of protein thermodynamic stabilization under solvent
+            isotope effects.
+          </div>
+          <div class="project-footer">
+            <div class="tech-chips">
+              <span class="tech-chip">GROMACS</span>
+              <span class="tech-chip">MDAnalysis</span>
+              <span class="tech-chip">Solvent Effects</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications Section -->
+  <section id="publications" class="section">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-subtitle">Academic Output</span>
+        <h2 class="section-title">Featured Publications</h2>
+      </div>
+
+      <div class="grid grid-2">
+        <!-- Pub 1 -->
+        <div class="publication-card reveal">
+          <span class="publication-badge">GCN / Docking</span>
+          <div class="publication-info">
+            <h3 class="publication-title">Binding-NetAna: A Graph Convolution-based Rescoring Tool for Protein-Ligand
+              Complexes</h3>
+            <p class="publication-authors">Shreyansh Suyash, et al.</p>
+            <p class="publication-venue">Journal of Molecular Modeling, 2026</p>
+            <a href="https://doi.org/10.1007/s13721-026-00784-6" target="_blank" rel="noopener noreferrer"
+              class="publication-doi-link">
+              <i data-lucide="external-link"></i> DOI: 10.1007/s13721-026-00784-6
+            </a>
+          </div>
+        </div>
+
+        <!-- Pub 2 -->
+        <div class="publication-card reveal">
+          <span class="publication-badge">GNN / Virtual Screening</span>
+          <div class="publication-info">
+            <h3 class="publication-title">DecoyFinderNet: Classifying Binder Molecules from Decoys using Graph Neural
+              Networks</h3>
+            <p class="publication-authors">Shreyansh Suyash, et al.</p>
+            <p class="publication-venue">Letters in Drug Design & Discovery, 2025</p>
+            <a href="https://doi.org/10.2174/0115734099429333260113070143" target="_blank" rel="noopener noreferrer"
+              class="publication-doi-link">
+              <i data-lucide="external-link"></i> DOI: 10.2174/0115734099429333260113070143
+            </a>
+          </div>
+        </div>
+
+        <!-- Pub 3 -->
+        <div class="publication-card reveal">
+          <span class="publication-badge">Enzymatic Insights</span>
+          <div class="publication-info">
+            <h3 class="publication-title">Tyrosinase and Tyrp2 Insights: Mechanistic Explanation of Activation and
+              Inhibition of Crucial Enzymes</h3>
+            <p class="publication-authors">Shreyansh Suyash, et al.</p>
+            <p class="publication-venue">Journal of Chemical Biology & Physics, 2024</p>
+            <a href="https://doi.org/10.1142/S2737416524500753" target="_blank" rel="noopener noreferrer"
+              class="publication-doi-link">
+              <i data-lucide="external-link"></i> DOI: 10.1142/S2737416524500753
+            </a>
+          </div>
+        </div>
+
+        <!-- Pub 4 -->
+        <div class="publication-card reveal">
+          <span class="publication-badge">ML / Protein Design</span>
+          <div class="publication-info">
+            <h3 class="publication-title">Protein Stability: Research on Differentiating Stable vs Unstable Proteins
+              using Machine Learning</h3>
+            <p class="publication-authors">Shreyansh Suyash, et al.</p>
+            <p class="publication-venue">Computers in Biology and Medicine, 2024</p>
+            <a href="https://doi.org/10.1016/j.compbiolchem.2024.108081" target="_blank" rel="noopener noreferrer"
+              class="publication-doi-link">
+              <i data-lucide="external-link"></i> DOI: 10.1016/j.compbiolchem.2024.108081
+            </a>
+          </div>
+        </div>
+
+        <!-- Pub 5 -->
+        <div class="publication-card reveal" style="grid-column: span 1;">
+          <span class="publication-badge">Immunology / Vaccine</span>
+          <div class="publication-info">
+            <h3 class="publication-title">Vaccine Designing: Optimizing Vaccine Development for Marburg Virus</h3>
+            <p class="publication-authors">Shreyansh Suyash, et al.</p>
+            <p class="publication-venue">Biomedical and Pharmacology Journal, 2023</p>
+            <a href="https://doi.org/10.13005/bbra/3318" target="_blank" rel="noopener noreferrer"
+              class="publication-doi-link">
+              <i data-lucide="external-link"></i> DOI: 10.13005/bbra/3318
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-subtitle">Capabilities</span>
+        <h2 class="section-title">Technical Expertise</h2>
+      </div>
+
+      <div class="skills-wrapper">
+        <!-- AI/ML -->
+        <div class="skills-category reveal">
+          <h3 class="skills-cat-title"><i data-lucide="cpu"></i> AI & Machine Learning</h3>
+          <div class="skills-list">
+            <span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">Scikit-learn</span>
+            <span class="skill-tag">GCN (Graph Networks)</span>
+            <span class="skill-tag">VAE (Autoencoders)</span>
+            <span class="skill-tag">CNNs</span>
+            <span class="skill-tag">Neural Networks</span>
+            <span class="skill-tag">Supervised Learning</span>
+            <span class="skill-tag">Unsupervised Clustering</span>
+          </div>
+        </div>
+
+        <!-- Bio/Cheminformatics -->
+        <div class="skills-category reveal">
+          <h3 class="skills-cat-title"><i data-lucide="dna"></i> Bio & Cheminformatics</h3>
+          <div class="skills-list">
+            <span class="skill-tag">RDKit</span>
+            <span class="skill-tag">Biopython</span>
+            <span class="skill-tag">MDAnalysis</span>
+            <span class="skill-tag">Deep Purpose</span>
+            <span class="skill-tag">padelpy</span>
+            <span class="skill-tag">Protein-Ligand Interaction</span>
+            <span class="skill-tag">Sequence Alignment</span>
+          </div>
+        </div>
+
+        <!-- Simulation -->
+        <div class="skills-category reveal">
+          <h3 class="skills-cat-title"><i data-lucide="activity"></i> Physics-Based Simulations</h3>
+          <div class="skills-list">
+            <span class="skill-tag">GROMACS</span>
+            <span class="skill-tag">Molecular Docking</span>
+            <span class="skill-tag">MD Simulations</span>
+            <span class="skill-tag">QM/MM</span>
+            <span class="skill-tag">DFT</span>
+            <span class="skill-tag">MMPBSA / MMGBSA</span>
+            <span class="skill-tag">FEP (Free Energy)</span>
+          </div>
+        </div>
+
+        <!-- Languages & Tools -->
+        <div class="skills-category reveal">
+          <h3 class="skills-cat-title"><i data-lucide="code-2"></i> Languages & Data Science</h3>
+          <div class="skills-list">
+            <span class="skill-tag">Python (Pandas, NumPy)</span>
+            <span class="skill-tag">Seaborn / Matplotlib</span>
+            <span class="skill-tag">R Language</span>
+            <span class="skill-tag">SQL Databases</span>
+            <span class="skill-tag">Linux Shell Scripting</span>
+            <span class="skill-tag">Google Cloud (GCP)</span>
+            <span class="skill-tag">Git Version Control</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Achievements Section -->
+  <section id="education-achievements" class="section">
+    <div class="container">
+      <div class="grid grid-2">
+        <!-- Education -->
+        <div class="reveal">
+          <div class="section-header">
+            <span class="section-subtitle">Qualifications</span>
+            <h2 class="section-title">Education</h2>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:20px;">
+            <div class="glass-panel">
+              <span class="timeline-date" style="margin-bottom:8px; display:block;">2021 – 2023</span>
+              <h3 style="font-size:18px; margin-bottom:4px;">M.Tech in Pharmaceutical Science and Engineering</h3>
+              <p style="color:var(--text-secondary); font-size:14px; margin-bottom:8px;">IIT (ISM) Dhanbad</p>
+              <p style="font-weight:600; color:var(--accent-1); font-size:14px;">CGPA: 8.17</p>
+            </div>
+
+            <div class="glass-panel">
+              <span class="timeline-date" style="margin-bottom:8px; display:block;">2017 – 2021</span>
+              <h3 style="font-size:18px; margin-bottom:4px;">B.Tech in Biotechnology</h3>
+              <p style="color:var(--text-secondary); font-size:14px; margin-bottom:8px;">VIT Vellore</p>
+              <p style="font-weight:600; color:var(--accent-1); font-size:14px;">CGPA: 8.18</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Achievements -->
+        <div class="reveal">
+          <div class="section-header">
+            <span class="section-subtitle">Honors</span>
+            <h2 class="section-title">Achievements</h2>
+          </div>
+          <div class="achievements-grid" style="grid-template-columns: 1fr;">
+            <!-- Gate -->
+            <div class="achievement-card">
+              <div class="achievement-icon"><i data-lucide="award"></i></div>
+              <div>
+                <h3 class="achievement-title">GATE BT 2021 - AIR 396</h3>
+                <p class="achievement-desc">Qualified the Graduate Aptitude Test in Engineering in Biotechnology with a
+                  96.99 percentile rank.</p>
+              </div>
+            </div>
+
+            <!-- Training -->
+            <div class="achievement-card">
+              <div class="achievement-icon"><i data-lucide="users"></i></div>
+              <div>
+                <h3 class="achievement-title">QSAR & MD Instructor</h3>
+                <p class="achievement-desc">Led instructional workshops at Decode Lifesciences focusing on ML-based QSAR
+                  models and Molecular Dynamics workflows.</p>
+              </div>
+            </div>
+
+            <!-- Hackathon -->
+            <div class="achievement-card">
+              <div class="achievement-icon"><i data-lucide="trophy"></i></div>
+              <div>
+                <h3 class="achievement-title">Bioinspired Hackathon & Chess</h3>
+                <p class="achievement-desc">2nd Runner-up at Bioinspired Hackathon 2020. Chess Club Session Master at
+                  IIT (ISM) Dhanbad.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume Preview Section -->
+  <section id="resume-preview" class="section" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-subtitle">Curriculum Vitae</span>
+        <h2 class="section-title">Resume Preview</h2>
+      </div>
+
+      <div class="resume-preview-container reveal">
+        <div class="pdf-viewer-frame">
+          <object data="resume/Shreyansh_Suyash_Resume.pdf" type="application/pdf">
+            <iframe src="resume/Shreyansh_Suyash_Resume.pdf" title="Shreyansh Suyash Resume PDF">
+              <div class="resume-fallback-text">
+                <p>Your browser does not support inline PDF viewing. Please download the PDF using the link below.</p>
+              </div>
+            </iframe>
+          </object>
+        </div>
+
+        <a href="resume/Shreyansh_Suyash_Resume.pdf" class="btn btn-primary" download="Shreyansh_Suyash_Resume.pdf"
+          aria-label="Download Resume PDF">
+          <i data-lucide="download"></i> Download Full Resume
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-subtitle">Get in Touch</span>
+        <h2 class="section-title">Contact Me</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-list reveal">
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i data-lucide="mail"></i></div>
+            <div>
+              <h3 class="contact-info-title">Email</h3>
+              <p class="contact-info-value"><a href="mailto:suyash.sh19@gmail.com">suyash.sh19@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i data-lucide="phone"></i></div>
+            <div>
+              <h3 class="contact-info-title">Phone</h3>
+              <p class="contact-info-value"><a href="tel:+917979033414">+91 79790 33414</a></p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i data-lucide="map-pin"></i></div>
+            <div>
+              <h3 class="contact-info-title">Location</h3>
+              <p class="contact-info-value">Bengaluru, Karnataka, India</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i data-lucide="globe"></i></div>
+            <div>
+              <h3 class="contact-info-title">Profiles</h3>
+              <p class="contact-info-value" style="display:flex; gap:10px; margin-top:4px;">
+                <a href="https://github.com/ShSuyash" target="_blank" rel="noopener noreferrer"
+                  style="color:var(--accent-1); font-weight:600;">GitHub</a> •
+                <a href="https://www.linkedin.com/in/sh-suyash/" target="_blank" rel="noopener noreferrer"
+                  style="color:var(--accent-1); font-weight:600;">LinkedIn</a> •
+                <a href="https://orcid.org/0000-0003-2465-0908" target="_blank" rel="noopener noreferrer"
+                  style="color:var(--accent-1); font-weight:600;">ORCID</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel reveal">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="name" class="form-label">Your Name</label>
+                <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" id="subject" class="form-control" placeholder="Research Collaboration / Inquiries"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" class="form-control" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <div id="form-status" class="form-status"></div>
+
+            <button type="submit" class="btn btn-primary" style="align-self: flex-start;">
+              Send Message <i data-lucide="send"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <p>© 2026 Shreyansh Suyash. All rights reserved.</p>
+      <p>Built with HTML5, CSS3, & Vanilla JS</p>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-Top Button -->
+  <button class="scroll-to-top" id="scroll-top-btn" aria-label="Scroll back to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- JS Logic -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    // Initialize Lucide Icons initially
+    lucide.createIcons();
+  </script>
+</body>
+
+</html>
